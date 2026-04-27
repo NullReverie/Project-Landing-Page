@@ -3,91 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
     <title>Project: Landing Page</title>
 </head>
 <body>
-    <!--Header Section-->
 
-    <header>
-        <div class="navbar">
+    <!--Project should contain 4 sections & a Footer
+    1. Nav & hero
+    2. Information Section
+    3. Quote Section
+    4. Call to Action Section
+    -->
+    <div class="hero-section">
+
+        <!--Header and Navigation-->
+        <!--This contains the Logo & the Nav Menue-->
+        <header class="header">
+
+            <!--Logo Container-->
             <div class="logo">Header Logo</div>
-            <nav class="links">
-                <ul>
-                    <li>Home</li>
-                    <li>About</li>
-                    <li>Contact</li>
-                </ul>
-            </nav>
-        </div>
 
-        <!--Hero Section-->
+            <!--Nav List-->
+            <ul class="nav-links">
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </header>
 
-        <div class="hero">
-            <div class="hero-text">
+        <!--Hero Section begins-->
+
+        <div class="hero-container">
+            <div class="hero-description">
                 <h1>This website is awesome</h1>
-                <p>This website has some subtext that goes here under the main title. It's a smaller font and the color is lower contrast</p>
-                <button class="sign-up" type="button">Sign up</button>
+                <p class="sub-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium adipisci error dolor nulla aperiam perferendis quia iure? Delectus eligendi tenetur totam nam asperiores a in minima, voluptate facilis quasi libero?</p>
+                <button class="hero-btn">Sign Up</button>
             </div>
-            <div class="hero-img">
-                <img src="" alt="">
+            <div class="hero-image">
+                <img src="https://placehold.co/330x188/EEE/31343C" alt="Placeholder Image">
             </div>
         </div>
-
-    </header>
+    </div>
 
     <!--Information Section-->
 
-    <section>
-        <h2>What you need to know about me.</h2>
-        <div class="info">
-            <div class="block"></div>
-            <p>this is some subtext under an illustration or image</p>
-        </div>
-
-        <div class="info">
-            <div class="block"></div>
-            <p>this is some subtext under an illustration or image</p>
-        </div>
-
-        <div class="info">
-            <div class="block"></div>
-            <p>this is some subtext under an illustration or image</p>
-        </div>
-
-        <div class="info">
-            <div class="block"></div>
-            <p>this is some subtext under an illustration or image</p>
-        </div>
-        
-    </section>
-
     <!--Quote Section-->
 
-    <section class="quote">
-        <blockquote>
-            "This is an inspiring quote, or testimonial from a customer. Maybe it's just filing up space, or maybe people will actually read it. Who knows? All I know is that it looks nice."
-        </blockquote>
-        <p><strong>-Thor, God of Thunder</strong></p>
-    </section>
+    <!--Call to Action Section-->
 
-    <!--Action Section-->
-
-    <section class="action">
-        <div class="action-box">
-            <div class="action-text">
-                <p><strong>Call to action! It's time!</strong></p>
-                <p>Sign up for our product by clicking that button right over there!</p>
-            </div>
-            <button class="action-button">Sign up</button>
-        </div>
-        
-    </section>
-
-    <!--Footer Section-->
-
-    <footer class="footer">
-        <p class="footer-text">Copyright @ The Odin Project 2026</p>
-    </footer>
+    <!--Footer-->
     
 </body>
 </html>
